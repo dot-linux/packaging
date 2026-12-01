@@ -12,3 +12,7 @@ copyright lines and the `cutefish.org` domain references were left as they are (
 ## License
 
 Upstream published this repository without a license file. The rest of the Cutefish project is Copyright 2026 Reion Wong under the BSD-3-Clause license, and that is the license assumed here, but upstream has not confirmed it for this repository. Until it does, treat this repository as a reference and do not build anything on it that you could not rebuild. Where a directory carries its own `debian/copyright` (for example `debian/dot-ghostty-vt/`), that file applies to the code it describes.
+
+## Branding
+
+The Dot logo files in this repository are copies of the logo of the Dot project. They are not covered by the license of this repository: the terms for the name and the logo are in `branding/LICENSE.md` of https://github.com/dot-linux/dot (you may refer to Dot with them, you may not use them as the mark of another product).

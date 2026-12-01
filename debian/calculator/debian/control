@@ -1,16 +1,16 @@
-Source: cutefish-calculator
+Source: dot-calculator
 Section: utils
 Priority: optional
 Maintainer: Reion Wong <reionwong@gmail.com>
 Build-Depends: cmake,
                debhelper-compat (= 13),
-               cutefish-toolkit
+               dot-toolkit
 Standards-Version: 4.7.2
-Homepage: https://github.com/cutefishos/calculator
+Homepage: https://github.com/dot-linux/calculator
 
-Package: cutefish-calculator
+Package: dot-calculator
 Architecture: any
-Depends: cutefish-toolkit,
+Depends: dot-toolkit,
          ${misc:Depends},
          ${shlibs:Depends}
-Description: CutefishOS Calculator
+Description: Dot Calculator

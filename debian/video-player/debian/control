@@ -1,20 +1,20 @@
-Source: cutefish-video-player
+Source: dot-video-player
 Section: video
 Priority: optional
 Maintainer: Reion Wong <reionwong@gmail.com>
 Build-Depends: cmake,
                debhelper-compat (= 13),
-               cutefish-toolkit,
+               dot-toolkit,
                libicu-dev,
                libmpv-dev (>= 0.35),
                pkg-config
 Standards-Version: 4.7.2
-Homepage: https://github.com/cutefishos/video-player
+Homepage: https://github.com/dot-linux/video-player
 
-Package: cutefish-video-player
+Package: dot-video-player
 Architecture: any
-Depends: cutefish-toolkit,
+Depends: dot-toolkit,
          libmpv2,
          ${misc:Depends},
          ${shlibs:Depends}
-Description: CutefishOS Video Player
+Description: Dot Video Player

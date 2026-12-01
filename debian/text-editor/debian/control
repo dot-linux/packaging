@@ -1,19 +1,19 @@
-Source: cutefish-text-editor
+Source: dot-text-editor
 Section: editors
 Priority: optional
 Maintainer: Reion Wong <reionwong@gmail.com>
 Build-Depends: cmake,
                debhelper-compat (= 13),
-               cutefish-toolkit,
+               dot-toolkit,
                libicu-dev,
                libpcre2-dev,
                pkg-config
 Standards-Version: 4.7.2
-Homepage: https://github.com/cutefishos/text-editor
+Homepage: https://github.com/dot-linux/text-editor
 
-Package: cutefish-text-editor
+Package: dot-text-editor
 Architecture: any
-Depends: cutefish-toolkit,
+Depends: dot-toolkit,
          ${misc:Depends},
          ${shlibs:Depends}
-Description: CutefishOS Text Editor
+Description: Dot Text Editor

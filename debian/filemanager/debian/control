@@ -1,11 +1,11 @@
-Source: cutefish-filemanager
+Source: dot-filemanager
 Section: devel
 Priority: optional
 Maintainer: Reion Wong <reionwong@gmail.com>
 Build-Depends: cmake,
                debhelper-compat (= 13),
-               cutefish-toolkit,
-               cutefish-framework,
+               dot-toolkit,
+               dot-framework,
                libarchive-dev,
                libbz2-dev,
                libfuse3-dev,
@@ -20,15 +20,15 @@ Build-Depends: cmake,
                pkg-config,
                zlib1g-dev
 Standards-Version: 4.7.2
-Homepage: https://github.com/cutefishos/filemanager
+Homepage: https://github.com/dot-linux/filemanager
 
-Package: cutefish-filemanager
+Package: dot-filemanager
 Architecture: any
 Depends: udisks2,
          eject,
          fuse3,
-         cutefish-toolkit,
-         cutefish-framework,
+         dot-toolkit,
+         dot-framework,
          ${misc:Depends},
          ${shlibs:Depends}
-Description: CutefishOS File Manager
+Description: Dot File Manager

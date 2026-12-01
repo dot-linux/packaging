@@ -1,23 +1,23 @@
-Source: cutefish-clock
+Source: dot-clock
 Section: utils
 Priority: optional
 Maintainer: Reion Wong <reionwong@gmail.com>
 Build-Depends: cmake,
                debhelper-compat (= 13),
-               cutefish-toolkit,
+               dot-toolkit,
                libicu-dev,
                libpipewire-0.3-dev,
                pkg-config
 Standards-Version: 4.7.2
-Homepage: https://github.com/cutefishos/clock
+Homepage: https://github.com/dot-linux/clock
 
-Package: cutefish-clock
+Package: dot-clock
 Architecture: any
-Depends: cutefish-toolkit,
+Depends: dot-toolkit,
          tzdata,
          ${misc:Depends},
          ${shlibs:Depends}
-Description: CutefishOS Clock
+Description: Dot Clock
  World clock, alarms, stopwatch and timers. Alarms and timers ring from
- cutefish-clock-alarms, a small service started with the session, while the
+ dot-clock-alarms, a small service started with the session, while the
  window is closed.
